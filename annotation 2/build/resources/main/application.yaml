@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: annotation
+  data:
+    mongodb:
+      database: annotation
+      uri: mongodb://localhost:27017/annotation
